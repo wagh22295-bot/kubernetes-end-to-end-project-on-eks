@@ -96,12 +96,6 @@ File: `mygame-svc.yaml`
 - GitHub: [wagh22295-bot](https://github.com/wagh22295-bot)
 - Project Repository: [Kubernetes End-to-End Project on EKS](https://github.com/wagh22295-bot/kubernetes-end-to-end-project-on-eks)
 
-## Source Reference
-
-This project is adapted from the original learning project:
-[NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects)
-
----
 
 **Project:** Kubernetes End-to-End Project on Amazon EKS  
 **Domain:** AWS Cloud & DevOps
